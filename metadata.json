@@ -1,0 +1,6 @@
+{
+  "name": "EARTH//PULSE",
+  "description": "The living intelligence layer for our planet. Real-time environmental monitoring, global geographic explorer, research, news, and community observations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
